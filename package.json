@@ -1,0 +1,21 @@
+{
+  "name": "digital-passport",
+  "version": "1.0.0",
+  "description": "Digital-Passport (Team Project)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bhumithakral18/Digital-Passport.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bhumithakral18/Digital-Passport/issues"
+  },
+  "homepage": "https://github.com/bhumithakral18/Digital-Passport#readme"
+}
